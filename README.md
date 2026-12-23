@@ -6,6 +6,7 @@ Public projects:
 - [carousel-skill](https://github.com/Alicmer/carousel-skill) — Agent Skill that turns one outline into a Xiaohongshu-style multi-image carousel: a cover plus content slides, rendered locally in Chinese and English.
 - [recap-skill](https://github.com/Alicmer/recap-skill) — Agent Skill that turns notes, Markdown, or a CSV into a scroll-driven recap page, a long share image, and social cards. Local rendering, Chinese and English.
 - [deck-skill](https://github.com/Alicmer/deck-skill) — Agent Skill that turns a Markdown outline, talk notes, or a short article into a designed 16:9 slide deck: 1920x1080 PNG slides, a PDF, and a contact sheet. Local rendering, Chinese and English.
+- [kinetic-skill](https://github.com/Alicmer/kinetic-skill) — Agent Skill that turns a short line of Chinese or English text into a looping kinetic-typography GIF and MP4, rendered locally.
 - [repo-launch-kit](https://github.com/Alicmer/repo-launch-kit) — Agent Skill and CLI that generates README banners, social preview cards, a terminal demo GIF, and bilingual launch drafts from a repository, locally.
 - [hege](https://github.com/Alicmer/hege) — Local code-quality gate for Python, JavaScript, and TypeScript.
 - [2027-life-wheel-planner](https://github.com/Alicmer/2027-life-wheel-planner) — Free interactive 2027 Life Wheel and Goal Planner.
@@ -20,6 +21,7 @@ Public projects:
 - [carousel-skill](https://github.com/Alicmer/carousel-skill) — 将一份大纲生成为小红书风格多图轮播的 Agent Skill：一张封面加内容页，本地渲染，支持中文和英文。
 - [recap-skill](https://github.com/Alicmer/recap-skill) — 将笔记、Markdown 或 CSV 生成为滚动回顾页、长图分享图和社交卡片的 Agent Skill。本地渲染，支持中文和英文。
 - [deck-skill](https://github.com/Alicmer/deck-skill) — 将 Markdown 大纲、演讲笔记或短文生成为设计好的 16:9 幻灯片的 Agent Skill：1920x1080 PNG 幻灯片、PDF 和总览图。本地渲染，支持中文和英文。
+- [kinetic-skill](https://github.com/Alicmer/kinetic-skill) — 把一句中文或英文短句做成循环播放的动态字体 GIF 和 MP4 的 Agent Skill，本地渲染。
 - [repo-launch-kit](https://github.com/Alicmer/repo-launch-kit) — 从仓库在本地生成 README 横幅、社交预览卡片、终端演示 GIF 和双语发布草稿的 Agent Skill 与 CLI。
 - [hege](https://github.com/Alicmer/hege) — 面向 Python、JavaScript 和 TypeScript 的本地代码质量门禁。
 - [2027-life-wheel-planner](https://github.com/Alicmer/2027-life-wheel-planner) — 免费的交互式 2027 人生轮与目标规划器。
